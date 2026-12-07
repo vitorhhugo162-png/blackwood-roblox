@@ -7,7 +7,7 @@ BLACKWOOD é um FPS cooperativo de terror e sobrevivência para Roblox. Até oit
 
 ## Visão rápida
 
-| Área | Situação atual |
+| Área | Situação atual | problema na construção
 |---|---|
 | Menu e arsenal | Implementado; seletor temporário de onda disponível apenas ao criador no Studio |
 | Combate FPS | ACS 2.0.1 integrado e adaptado ao BLACKWOOD |
